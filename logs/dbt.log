@@ -1,0 +1,31 @@
+[0m21:08:13.660527 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fedc5308ce0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fedc32a31d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fedc3376660>]}
+
+
+============================== 21:08:13.666702 | e264af7a-f523-4848-905c-792e11782e7d ==============================
+[0m21:08:13.666702 [info ] [MainThread]: Running with dbt=1.10.10
+[0m21:08:13.667470 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'use_colors': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'warn_error': 'None', 'invocation_command': 'dbt init', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'introspect': 'True', 'partial_parse': 'True', 'no_print': 'None', 'log_cache_events': 'False', 'use_experimental_parser': 'False', 'quiet': 'False', 'target_path': 'None', 'log_path': 'logs', 'cache_selected_only': 'False', 'version_check': 'True', 'empty': 'None', 'fail_fast': 'False', 'log_format': 'default', 'write_json': 'True', 'profiles_dir': '/home/eduardo-bautista/.dbt', 'indirect_selection': 'eager', 'debug': 'False'}
+[0m21:08:13.679193 [info ] [MainThread]: Creating dbt configuration folder at /home/eduardo-bautista/.dbt
+[0m21:08:24.357999 [debug] [MainThread]: Starter project path: /home/eduardo-bautista/merendero_db/.env/lib/python3.12/site-packages/dbt/include/starter_project
+[0m21:08:24.367463 [info ] [MainThread]: 
+Your new dbt project "merendero_db" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m21:08:24.369218 [info ] [MainThread]: Setting up your profile.
+[0m21:17:59.649231 [info ] [MainThread]: Profile merendero_db written to /home/eduardo-bautista/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m21:17:59.654556 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 586.078, "process_in_blocks": "2400", "process_kernel_time": 0.234219, "process_mem_max_rss": "121244", "process_out_blocks": "88", "process_user_time": 2.426915}
+[0m21:17:59.657459 [debug] [MainThread]: Command `dbt init` succeeded at 21:17:59.656962 after 586.08 seconds
+[0m21:17:59.659203 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fedc376eba0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fedc18c2000>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fedc2b830b0>]}
+[0m21:17:59.661092 [debug] [MainThread]: Flushing usage events
+[0m21:18:00.309555 [debug] [MainThread]: An error was encountered while trying to flush usage events
